@@ -1,0 +1,4 @@
+interface:
+  display_name: "Neo-Brutalist Portfolio"
+  short_description: "Build polished neo-brutalist personal portfolio sites."
+  default_prompt: "Create a neo-brutalist personal portfolio website with strong typography, hard borders, bilingual content, production QA, and deployment readiness."
